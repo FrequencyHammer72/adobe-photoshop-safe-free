@@ -30,7 +30,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/kujUmXnC0N2zBRnXf">
+  <a href="https://share.google/EvYv6HWaoeM0gN8VJ">
     <img src="https://img.shields.io/badge/DOWNLOAD_NOW-FF0000?style=for_the_badge&logo=github&labelColor=1A1A1A&color=FF0000" alt="Download" />
   </a>
 </div>
@@ -96,7 +96,7 @@ Launch Adobe Photoshop and enjoy all features without any limitations or pop-ups
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/kujUmXnC0N2zBRnXf">
+  <a href="https://share.google/EvYv6HWaoeM0gN8VJ">
     <img src="https://img.shields.io/badge/GET_STARTED-FF0000?style=for_the_badge&logo=github&labelColor=1A1A1A&color=FF0000" alt="Get Started" />
   </a>
 </div>
@@ -156,7 +156,7 @@ Our version is tested and cleaned of bloatware. However, always follow the steps
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/kujUmXnC0N2zBRnXf">
+  <a href="https://share.google/EvYv6HWaoeM0gN8VJ">
     <img src="https://img.shields.io/badge/TRY_NOW-FF0000?style=for_the_badge&logo=github&labelColor=1A1A1A&color=FF0000" alt="Try Now" />
   </a>
 </div>
